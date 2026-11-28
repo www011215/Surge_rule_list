@@ -30,6 +30,7 @@ DOMAIN,browser-intake-us5-datadoghq.com
 # --- added 2026-06-03 round 2 ("多放不能漏": multi-source + Anthropic official init-firewall.sh / network-config / data-usage audit; all dig-verified) ---
 DOMAIN-SUFFIX,anthropic.ai
 DOMAIN-SUFFIX,anthropic.org
+DOMAIN-SUFFIX,modelhardwarestandard.com
 DOMAIN-SUFFIX,claudeai.com
 DOMAIN-SUFFIX,statsig.com
 DOMAIN-SUFFIX,statsigapi.net
